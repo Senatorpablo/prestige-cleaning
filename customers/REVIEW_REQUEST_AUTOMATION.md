@@ -1,4 +1,4 @@
-# Review Request Automation — Prestige Cleaning Croydon
+# Review Request Automation — Pristine Cleaning Crew Croydon
 
 The full automated Google review request flow. Triggers off `Customer Pipeline` sheet, fires from Apps Script, sends both email and WhatsApp so the customer only needs to tap once.
 
@@ -139,7 +139,7 @@ function autoReviewRequest() {
 
 ### Template (`review_t1` row in the `Templates` sheet)
 
-**Subject:** `Quick favour? A 30-sec Google review for Prestige Cleaning 🙏`
+**Subject:** `Quick favour? A 30-sec Google review for Pristine Cleaning Crew 🙏`
 
 **HTML body:**
 
@@ -175,7 +175,7 @@ function autoReviewRequest() {
 
 <p style="margin-top:32px;">Cheers,<br>
   <strong>{ownerName}</strong><br>
-  Prestige Cleaning Croydon</p>
+  Pristine Cleaning Crew Croydon</p>
 
 <p style="font-size:12px;color:#999;margin-top:32px;">
   Not the right time? <a href="{unsubscribe}">Pause review requests for 90 days</a>.

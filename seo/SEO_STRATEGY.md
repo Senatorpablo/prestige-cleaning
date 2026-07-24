@@ -1,4 +1,4 @@
-# Local SEO & Citation Strategy — Prestige Cleaning (Croydon)
+# Local SEO & Citation Strategy — Pristine Cleaning Crew (Croydon)
 
 > **Target area:** Croydon (CR0–CR9) + Bromley, Sutton, Lambeth, Merton
 > **Services:** Residential, end-of-tenancy, commercial/office, post-construction, emergency/one-off
@@ -326,7 +326,7 @@ The 2024–2025 GBP update pushed **review velocity, photo freshness, and GBP Q&
 - [ ] **Hours:** Set, including "open now" hours for emergencies. If 24/7, set it.
 
 ### 5B. Profile Description (750-character limit)
-- [ ] First sentence: **"Prestige Cleaning is a Croydon-based domestic and commercial cleaning company serving CR0–CR9 and surrounding boroughs."**
+- [ ] First sentence: **"Pristine Cleaning Crew is a Croydon-based domestic and commercial cleaning company serving CR0–CR9 and surrounding boroughs."**
 - [ ] Mention key services: end-of-tenancy, deep cleaning, regular weekly/fortnightly, office cleaning, post-construction.
 - [ ] Mention differentiators: insured, DBS-checked, eco-friendly products, satisfaction guarantee.
 - [ ] Mention service speed: same-day, emergency response.
@@ -445,7 +445,7 @@ For a brand-new business: **start with a free Google review link generator + man
 - **Respond to every review** — good or bad. Owner response is a 2024–2025 ranking signal.
 - **First review: 24 hours after submission.** Don't wait.
 - **Response template — positive:**
-  > "Thank you so much, [Name]! It was a pleasure handling your [service] in [neighbourhood]. We'll be sure to pass your kind words to the team. We've saved your details and will be in touch when you're ready for the next visit. — [Owner Name], Prestige Cleaning"
+  > "Thank you so much, [Name]! It was a pleasure handling your [service] in [neighbourhood]. We'll be sure to pass your kind words to the team. We've saved your details and will be in touch when you're ready for the next visit. — [Owner Name], Pristine Cleaning Crew"
 - **Response template — negative:**
   > "Hi [Name], I'm really sorry the clean didn't meet your expectations. I'd love to make this right — could you email me at [email] or call me directly on [phone]? We stand behind our work and will return to re-clean anything you're not happy with, no charge. — [Owner Name]"
 - **Keyword seeding in replies:** Mention service + area naturally. "Thanks for choosing us for your end-of-tenancy clean in Addiscombe!" This is fair game and helps ranking.
@@ -520,7 +520,7 @@ For commercial clients, **Checkatrade + LinkedIn recommendations** outperform Go
 Copy this block to use on **every** citation submission for consistency:
 
 ```
-Business name:   Prestige Cleaning Ltd (or your legal entity)
+Business name:   Pristine Cleaning Crew Ltd (or your legal entity)
 Address line 1:  [Street number + road]
 Address line 2:  [Area, Croydon]
 Postcode:        [CR0 XXX]
@@ -560,4 +560,4 @@ Description:    (see §5B)
 
 ---
 
-*Strategy prepared for Prestige Cleaning — first customer secured, scale-up phase begins.*
+*Strategy prepared for Pristine Cleaning Crew — first customer secured, scale-up phase begins.*

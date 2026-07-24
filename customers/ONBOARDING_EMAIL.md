@@ -1,4 +1,4 @@
-# Onboarding Email Sequence — Prestige Cleaning Croydon
+# Onboarding Email Sequence — Pristine Cleaning Crew Croydon
 
 Sent automatically via Apps Script after the booking confirmation (see `BOOKING_SYSTEM.md`). Five emails, fired by trigger — Day 0, Day −1 (pre-visit), Day 0 (post-walkthrough), Day 1 (post-clean), Day 30 (review pulse).
 
@@ -22,7 +22,7 @@ All copy lives in this file. The Apps Script reads the template body from a `Tem
 
 ## Email 1 — Welcome (sent +5 min after booking)
 
-**Subject:** `Welcome to Prestige Cleaning — here's how the first visit works`
+**Subject:** `Welcome to Pristine Cleaning Crew — here's how the first visit works`
 
 **Preheader (inbox preview):** Quick guide to your first clean, what to expect, and how to prep.
 
@@ -32,7 +32,7 @@ All copy lives in this file. The Apps Script reads the template body from a `Tem
 
 <p>Hi {firstName},</p>
 
-<p>Thanks for booking <strong>Prestige Cleaning</strong> for
+<p>Thanks for booking <strong>Pristine Cleaning Crew</strong> for
   <strong>{cleanType}</strong> on <strong>{day} {date}</strong>. This
   email is the cheat-sheet for your first visit — feel free to skim
   now and refer back to it later.</p>
@@ -110,7 +110,7 @@ All copy lives in this file. The Apps Script reads the template body from a `Tem
 
 <p style="margin-top:32px;">Looking forward to it,<br>
   <strong>{ownerName}</strong><br>
-  Prestige Cleaning Croydon<br>
+  Pristine Cleaning Crew Croydon<br>
   📞 {phone} &nbsp;·&nbsp; 💬 <a href="https://wa.me/{whatsappDigits}">WhatsApp</a></p>
 
 </body></html>
@@ -207,7 +207,7 @@ How did {firstName}'s first clean go? Quick reply helps us massively
 
 <p style="margin-top:32px;">Cheers,<br>
   <strong>{ownerName}</strong><br>
-  Prestige Cleaning Croydon</p>
+  Pristine Cleaning Crew Croydon</p>
 
 </body></html>
 ```
@@ -238,7 +238,7 @@ Add a `Templates` tab in `Customer Pipeline` with this header row and one row pe
 
 | A: key | B: subject | C: htmlBody |
 |---|---|---|
-| `welcome` | `Welcome to Prestige Cleaning…` | (paste above) |
+| `welcome` | `Welcome to Pristine Cleaning Crew…` | (paste above) |
 | `recap` | `We're underway at…` | (paste above) |
 | `pulse30` | `A month in — how are we doing?` | (paste above) |
 

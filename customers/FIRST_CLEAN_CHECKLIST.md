@@ -1,4 +1,4 @@
-# First Clean Checklist — Prestige Cleaning Croydon
+# First Clean Checklist — Pristine Cleaning Crew Croydon
 
 What we actually do, on the ground, for a customer's first visit. Built from the assumption that we have **one chance to make the first clean feel different from every other cleaning company they've ever used.** Get this right and we keep them for years.
 
@@ -182,12 +182,12 @@ We'll redo it on the spot, no charge.
 📎 End-of-job report attached (PDF / photos)
 
 — {your name}
-Prestige Cleaning Croydon
+Pristine Cleaning Crew Croydon
 ```
 
 ### The full version (PDF / Google Doc) — template
 
-**Header:** `Prestige Cleaning — End of Job Report`
+**Header:** `Pristine Cleaning Crew — End of Job Report`
 **Subheader:** `{Customer name} · {address} · {date} · {clean type} · {start–finish times}`
 
 | Section | Content |

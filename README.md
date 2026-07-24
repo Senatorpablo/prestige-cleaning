@@ -1,4 +1,4 @@
-# Prestige Cleaning Co. — Social Media & Growth System
+# Pristine Cleaning Crew — Social Media & Growth System
 
 > Croydon-based cleaning business. Just landed first customer. This system takes you from 1 customer to a full pipeline of 5-10+ recurring clients in 90 days.
 

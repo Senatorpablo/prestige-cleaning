@@ -1,10 +1,10 @@
 business:
-  name: "Prestige Cleaning Co."
-  tagline: "Croydon's most thorough clean — guaranteed."
+  name: "Pristine Cleaning Crew"
+  tagline: "Croydon's friendliest, most thorough clean — guaranteed."
   area: "Croydon + 5-mile radius"
   phone: "+44 7XXX XXXXXX"
-  email: "hello@prestigecleaning.co.uk"
-  website: "https://prestigecleaning.co.uk"
+  email: "hello@pristinecleaningcrew.co.uk"
+  website: "https://pristinecleaningcrew.co.uk"
   owner: "Dawn"
 
 platforms:
@@ -29,7 +29,7 @@ content_mix:
   promotional: 0.15
 
 hashtags_core:
-  - "#PrestigeCleaning"
+  - "#PristineCleaningCrew"
   - "#CroydonCleaners"
   - "#CleanCroydon"
   - "#SouthLondonCleaning"

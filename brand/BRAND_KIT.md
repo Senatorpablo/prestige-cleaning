@@ -1,7 +1,7 @@
-# Prestige Cleaning — Brand Kit
+# Pristine Cleaning Crew — Brand Kit
 ## Croydon, South London
 
-> **Note:** Since you said "go ahead" without a brand already established, I'm proposing a brand package that ties to your existing Prestige Group. This gives you a **family of brands** under the Prestige umbrella (Prestige Cleaning, Prestige Waste, etc.) — strong for cross-selling and reputation building. If you'd rather go with a different name, you can swap it in 5 minutes.
+> **Note:** Since you said "go ahead" without a brand already established, I'm proposing a brand package that ties to your existing Prestige Group. This gives you a **family of brands** under the Prestige umbrella (Pristine Cleaning Crew, Prestige Waste, etc.) — strong for cross-selling and reputation building. If you'd rather go with a different name, you can swap it in 5 minutes.
 
 ---
 
@@ -9,7 +9,7 @@
 
 | Element | Choice | Rationale |
 |---|---|---|
-| **Business name** | **Prestige Cleaning Co.** | Family fit with Prestige Group. "Co." sounds established, trustworthy. |
+| **Business name** | **Pristine Cleaning Crew** | Family fit with Prestige Group. "Co." sounds established, trustworthy. |
 | **Alternative names** | Prestige Clean · Crystal Clear Cleaning Co. · Croydon Premier Clean | Backup options if you want a different angle |
 | **Tagline (primary)** | "Croydon's most thorough clean — guaranteed." | Direct, local, confidence-driven |
 | **Tagline (alternative)** | "Spotless homes, happier lives." | Emotional benefit-led |
@@ -35,7 +35,7 @@
 ## 3. Logo Concept (text description for designer / Canva)
 
 **Logo brief:**
-- Wordmark "Prestige Cleaning" in **Navy** (`#0A2540`)
+- Wordmark "Pristine Cleaning Crew" in **Navy** (`#0A2540`)
 - Tagline beneath: "Croydon · South London" in **Soft Grey** (`#6B7280`)
 - Accent element: a small **mint sparkle/flick** (✦) to the right of "Prestige" — symbolizes a fresh, polished result
 - Optional: small house outline in mint under the wordmark
@@ -107,7 +107,7 @@ Before launching, get these made (DIY or Fiverr £30-50):
 
 ## 8. Next Steps
 
-1. **Decide name** — go with Prestige Cleaning Co. or pick from alternatives
+1. **Decide name** — go with Pristine Cleaning Crew or pick from alternatives
 2. **Get logo made** — Fiverr (£30-50, 24-48hr turnaround) or Canva DIY
 3. **Register domain** — prestigecleaning.co.uk (£10/yr) — even if you don't build a site yet, grab it
 4. **Set up Gmail** — hello@prestigecleaning.co.uk (or bookings@, yourname@)

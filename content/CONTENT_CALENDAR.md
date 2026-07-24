@@ -1,7 +1,7 @@
-# Prestige Cleaning Co. — 4-Week Social Media Content Calendar
+# Pristine Cleaning Crew — 4-Week Social Media Content Calendar
 ## Croydon · South London
 
-> **Brand:** Prestige Cleaning Co. | **Tagline:** "Croydon's most thorough clean — guaranteed."
+> **Brand:** Pristine Cleaning Crew | **Tagline:** "Croydon's most thorough clean — guaranteed."
 > **Tone:** Friendly, professional, Croydon-friendly (not posh). First-person. Confident.
 > **Platforms:** Facebook (FB) · Instagram (IG) · Nextdoor (ND)
 > **Posting cadence:** 4 posts/week · Monday / Wednesday / Friday / Saturday
@@ -33,7 +33,7 @@
 ## Post 1 — Monday (Launch) — FACEBOOK
 **Type:** Special — Launch Announcement
 **Caption:**
-> We're live. Prestige Cleaning Co. has officially launched in Croydon.
+> We're live. Pristine Cleaning Crew has officially launched in Croydon.
 >
 > Family-run, fully insured, bringing our own eco-friendly kit. From quick weekly tidies in Addiscombe to full end-of-tenancy deep cleans in Crystal Palace — we're covering a 5-mile radius and ready to book.
 >

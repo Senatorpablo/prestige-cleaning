@@ -1,4 +1,4 @@
-# First Customer Playbook — Prestige Cleaning Co.
+# First Customer Playbook — Pristine Cleaning Crew
 ## What to do in the next 7 days to turn 1 customer into 5
 
 > **The single most important principle:** The first job is not about cleaning. It's about creating a moment the customer tells their friends about. Reviews, referrals, and word-of-mouth are how you get customers 2-5.
@@ -10,7 +10,7 @@
 ### Confirm the booking (text/email within 2 hours)
 Use this template:
 
-> Hi [Name], thanks for booking Prestige Cleaning! We're looking forward to [date] at [time].
+> Hi [Name], thanks for booking Pristine Cleaning Crew! We're looking forward to [date] at [time].
 >
 > Quick confirmation:
 > - Address: [their address]

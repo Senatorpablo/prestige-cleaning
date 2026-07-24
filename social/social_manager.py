@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Prestige Cleaning Co. — Social Media Manager
+Pristine Cleaning Crew — Social Media Manager
 Croydon, South London
 
 Generates and posts daily content to Facebook, Instagram (via Postiz),
@@ -27,12 +27,12 @@ CONFIG_PATH = ROOT / "config.yaml"
 
 DEFAULT_CONFIG = {
     "business": {
-        "name": "Prestige Cleaning Co.",
-        "tagline": "Croydon's most thorough clean — guaranteed.",
+        "name": "Pristine Cleaning Crew",
+        "tagline": "Croydon's friendliest, most thorough clean — guaranteed.",
         "area": "Croydon + 5-mile radius",
         "phone": "+44 7XXX XXXXXX",
-        "email": "hello@prestigecleaning.co.uk",
-        "website": "https://prestigecleaning.co.uk",
+        "email": "hello@pristinecleaningcrew.co.uk",
+        "website": "https://pristinecleaningcrew.co.uk",
         "owner": "Dawn",
     },
     "platforms": {
@@ -51,7 +51,7 @@ DEFAULT_CONFIG = {
         "promotional": 0.15,    # offers, CTAs
     },
     "hashtags_core": [
-        "#PrestigeCleaning", "#CroydonCleaners", "#CleanCroydon",
+        "#PristineCleaningCrew", "#CroydonCleaners", "#CleanCroydon",
         "#SouthLondonCleaning", "#CroydonLife", "#LocalBusiness",
         "#CleaningService", "#SpotlessHome",
     ],
@@ -113,7 +113,7 @@ TEMPLATES = {
         },
         {
             "topic": "first_job_celebration",
-            "copy": "We did our first Prestige Cleaning job in {neighbourhood} this week. A 3-bed deep clean — 4 hours, sparkling. Huge thank you to the customer for trusting a new business with their home. If you live in {neighbourhood} and want the same, we'd love to hear from you.",
+            "copy": "We did our first Pristine Cleaning Crew job in {neighbourhood} this week. A 3-bed deep clean — 4 hours, sparkling. Huge thank you to the customer for trusting a new business with their home. If you live in {neighbourhood} and want the same, we'd love to hear from you.",
             "visual": "Before/after of first job (kitchen or bathroom)",
             "cta": "DM us or book online.",
         },

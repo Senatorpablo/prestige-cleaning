@@ -1,4 +1,4 @@
-# Referral Program — Prestige Cleaning Croydon
+# Referral Program — Pristine Cleaning Crew Croydon
 
 **Mechanic:** Refer a neighbour, get **£10 off** your next clean. They get £10 off their first clean. No cap, no expiry, no gimmicks.
 
@@ -194,7 +194,7 @@ function maybeIssueReferralCredits(row) {
 ```html
 <p>Hi {firstName},</p>
 
-<p>{name}'s first Prestige Cleaning is done — and that means
+<p>{name}'s first Pristine Cleaning Crew is done — and that means
   <strong>£10 is in your account</strong>, ready to knock off your
   next clean.</p>
 
@@ -249,7 +249,7 @@ If credit exceeds invoice, the remainder stays `ACTIVE` with a new expiry 12 mon
 ## T&Cs (one short paragraph, link from every email + the program page)
 
 ```
-Prestige Cleaning Referral Program — Terms
+Pristine Cleaning Crew Referral Program — Terms
 
 • Both referrer and referee receive £10 off their next clean.
 • The referee's £10 is applied to their first clean invoice. The
@@ -264,7 +264,7 @@ Prestige Cleaning Referral Program — Terms
   don't qualify.
 • The program can be paused or changed with 30 days' notice to active
   referrers. Already-issued credits are honoured.
-• Prestige Cleaning reserves the right to revoke credits obtained
+• Pristine Cleaning Crew reserves the right to revoke credits obtained
   through abuse.
 ```
 

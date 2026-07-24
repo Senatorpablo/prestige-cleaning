@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Mark: 4-point sparkle in gold -->
+  <g transform="translate(8, 30)">
+    <path d="M 0 -16 L 4 -4 L 16 0 L 4 4 L 0 16 L -4 4 L -16 0 L -4 -4 Z" fill="#F4B942"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="36" y="32" font-family="Montserrat, -apple-system, sans-serif" font-weight="800" font-size="20" fill="#0A2540">
+    Pristine
+  </text>
+  <text x="118" y="32" font-family="Montserrat, -apple-system, sans-serif" font-weight="800" font-size="20" fill="#4ECDC4">
+    Crew
+  </text>
+  <text x="36" y="50" font-family="Open Sans, -apple-system, sans-serif" font-weight="500" font-size="9" fill="#6B7280" letter-spacing="1">
+    CROYDON · SOUTH LONDON
+  </text>
+</svg>

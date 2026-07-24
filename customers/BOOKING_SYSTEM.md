@@ -1,4 +1,4 @@
-# Booking System — Prestige Cleaning Croydon
+# Booking System — Pristine Cleaning Crew Croydon
 
 End-to-end booking flow built on **free tools** (Google Form + Google Calendar + Gmail + WhatsApp). No monthly software cost, no Typeform paywall. Total setup time: **~90 minutes**.
 
@@ -21,10 +21,10 @@ End-to-end booking flow built on **free tools** (Google Form + Google Calendar +
 
 ## 2. Build the booking form (Google Form)
 
-**Form title:** `Book a Clean — Prestige Cleaning Croydon`
+**Form title:** `Book a Clean — Pristine Cleaning Crew Croydon`
 
 **Form description (top of form, copy-paste):**
-> Thanks for choosing Prestige Cleaning. This takes ~2 minutes. We'll confirm your slot by email within 1 working hour and send a WhatsApp reminder the day before.
+> Thanks for choosing Pristine Cleaning Crew. This takes ~2 minutes. We'll confirm your slot by email within 1 working hour and send a WhatsApp reminder the day before.
 
 ### Questions — exact order and settings
 
@@ -117,7 +117,7 @@ function autoBook(e) {
   // 3) Send confirmation email
   MailApp.sendEmail({
     to: email,
-    subject: "Your Prestige Cleaning booking — " + cleanType + " on " +
+    subject: "Your Pristine Cleaning Crew booking — " + cleanType + " on " +
              Utilities.formatDate(start, "Europe/London", "EEE d MMM, h:mm a"),
     htmlBody: confirmationEmail(name, address, start, end, cleanType)
   });
@@ -167,11 +167,11 @@ Save → authorize with the business Gmail.
 ## 6. Confirmation email template (auto-sent)
 
 ```html
-Subject: Your Prestige Cleaning booking — {cleanType} on {day} {date}
+Subject: Your Pristine Cleaning Crew booking — {cleanType} on {day} {date}
 
 Hi {firstName},
 
-Thanks for booking Prestige Cleaning — we've got you down for:
+Thanks for booking Pristine Cleaning Crew — we've got you down for:
 
   📅 {day} {date}, arriving between {arrivalWindow}
   🏠 {address}
@@ -196,7 +196,7 @@ If you need to reschedule, just reply to this email — no charge with
 
 Cheers,
 {ownerName}
-Prestige Cleaning Croydon
+Pristine Cleaning Crew Croydon
 📞 {phone}  ·  💬 WhatsApp: {whatsapp}
 ```
 
@@ -211,7 +211,7 @@ Prestige Cleaning Croydon
 ```
 Hi {firstName} 👋
 
-Quick reminder — Prestige Cleaning tomorrow:
+Quick reminder — Pristine Cleaning Crew tomorrow:
 
 🗓  {day} {date}
 🕘  Arrival window: {arrivalWindow}

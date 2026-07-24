@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Prestige Cleaning Co. — Review Request Automation
+Pristine Cleaning Crew — Review Request Automation
 Send automated Google review request emails/SMS 24hrs after service.
 Track who has been asked (don't double-ask), and follow up if not reviewed within 7 days.
 """
@@ -99,7 +99,7 @@ As a thank you, anyone who refers a friend or neighbour gets £10 off their next
 Thanks so much for your support.
 
 — Dawn
-Prestige Cleaning Co.
+Pristine Cleaning Crew
 {phone}
 """
 
@@ -162,7 +162,7 @@ def send_review_sms(customer):
     # TODO: integrate Twilio when account is set up
     # For now, return the SMS text ready for manual sending
     sms = (
-        f"Hi {customer['name'].split()[0]}, thanks for choosing Prestige Cleaning! "
+        f"Hi {customer['name'].split()[0]}, thanks for choosing Pristine Cleaning Crew! "
         f"If you enjoyed the clean, a quick Google review would help us loads: {GOOGLE_REVIEW_LINK} "
         f"Reply STOP to opt out."
     )
@@ -256,7 +256,7 @@ def process_follow_ups(conn):
 # MAIN
 # ---------------------------------------------------------------------------
 def main():
-    print("=== Prestige Cleaning Co. — Review Request Manager ===\n")
+    print("=== Pristine Cleaning Crew — Review Request Manager ===\n")
     conn = init_db()
 
     # Process due requests (24-48hrs after service)

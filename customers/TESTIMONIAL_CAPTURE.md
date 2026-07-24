@@ -1,4 +1,4 @@
-# Testimonial Capture — Prestige Cleaning Croydon
+# Testimonial Capture — Pristine Cleaning Crew Croydon
 
 The full system for turning happy customers into named, photo-attributed quotes we can use on the website, Google Business Profile, Instagram, and printed leaflets.
 
@@ -62,7 +62,7 @@ Thanks so much 🙏
 
 ### The form (Google Form, takes 30 seconds to fill)
 
-Form title: `Share your Prestige Cleaning experience`
+Form title: `Share your Pristine Cleaning Crew experience`
 
 | # | Question | Type | Required |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Hi {firstName},
 Thanks for saying yes to a before/after photo. Could you reply to
 this email with one line:
 
-  "I give Prestige Cleaning permission to use photos of {addressShort}
+  "I give Pristine Cleaning Crew permission to use photos of {addressShort}
   taken on {date} on their website and social media, and confirm I
   own/have authority over the property."
 

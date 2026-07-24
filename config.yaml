@@ -1,0 +1,75 @@
+business:
+  name: "Prestige Cleaning Co."
+  tagline: "Croydon's most thorough clean — guaranteed."
+  area: "Croydon + 5-mile radius"
+  phone: "+44 7XXX XXXXXX"
+  email: "hello@prestigecleaning.co.uk"
+  website: "https://prestigecleaning.co.uk"
+  owner: "Dawn"
+
+platforms:
+  facebook:
+    enabled: true
+    postiz_account_id: null  # fill in after connecting Postiz
+  instagram:
+    enabled: true
+    postiz_account_id: null
+  nextdoor:
+    enabled: true
+    manual: true  # Nextdoor requires manual posting (no API)
+
+postiz:
+  api_key: ""  # set as env var POSTIZ_API_KEY for security
+  base_url: "https://api.postiz.com/v1"
+
+content_mix:
+  educational: 0.40
+  social_proof: 0.25
+  behind_scenes: 0.20
+  promotional: 0.15
+
+hashtags_core:
+  - "#PrestigeCleaning"
+  - "#CroydonCleaners"
+  - "#CleanCroydon"
+  - "#SouthLondonCleaning"
+  - "#CroydonLife"
+  - "#LocalBusiness"
+  - "#CleaningService"
+  - "#SpotlessHome"
+
+hashtags_local:
+  - "#Addiscombe"
+  - "#Purley"
+  - "#SouthNorwood"
+  - "#CrystalPalace"
+  - "#Coulsdon"
+  - "#Sanderstead"
+  - "#ThorntonHeath"
+  - "#Norbury"
+  - "#Selhurst"
+  - "#Shirley"
+  - "#WestWickham"
+  - "#Bromley"
+
+neighbourhoods:
+  - "Addiscombe"
+  - "Purley"
+  - "South Norwood"
+  - "Crystal Palace"
+  - "Coulsdon"
+  - "Sanderstead"
+  - "Thornton Heath"
+  - "Norbury"
+  - "Selhurst"
+  - "Shirley"
+  - "West Wickham"
+  - "New Addington"
+  - "Waddon"
+  - "Broad Green"
+
+# Cron schedule (in cron syntax, used to register via setup)
+schedule:
+  generate_calendar: "0 8 * * 1"        # Monday 8am — generate next 2 weeks
+  post_daily:        "0 9 * * *"        # 9am daily — post today's content
+  engagement_check:  "0 18 * * *"       # 6pm daily — reply to comments

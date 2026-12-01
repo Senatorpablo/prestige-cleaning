@@ -36,6 +36,7 @@
   }
   </script>
 
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -252,25 +253,25 @@
   <section id="testimonials" class="testimonials">
     <div class="container">
       <h2 class="section-title">What Croydon says</h2>
-      <p class="section-sub">Real reviews from real customers. <a href="#contact">Be our next.</a></p>
+      <!-- ⚠️ PLACEHOLDER CONTENT — the cards below are neutral placeholders.
+           Do NOT publish invented reviews. Replace each card with a real,
+           verifiable customer quote (with their permission) as reviews come in. -->
+      <p class="section-sub">We're collecting reviews from our first customers. <a href="#contact">Be our next.</a></p>
       <div class="testimonial-grid">
 
         <div class="testimonial">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"Dawn was brilliant — arrived on time, super thorough, and the kitchen looks brand new. Already booked her again for next month."</p>
-          <div class="testimonial-author">— Sarah, Purley</div>
+          <p class="testimonial-text">[Testimonial placeholder — real customer quote goes here once a review is received.]</p>
+          <div class="testimonial-author">— First name, Croydon area</div>
         </div>
 
         <div class="testimonial">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"Used them for end-of-tenancy on my flat. Got my full deposit back. The letting agent even said it was the cleanest they'd seen. Job done."</p>
-          <div class="testimonial-author">— Marcus, Addiscombe</div>
+          <p class="testimonial-text">[Testimonial placeholder — replace with a real customer quote and their first name + area, with permission.]</p>
+          <div class="testimonial-author">— First name, Croydon area</div>
         </div>
 
         <div class="testimonial">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"We've tried three cleaners in South Norwood. Pristine are the first ones who actually get the limescale off the shower. Now booked weekly."</p>
-          <div class="testimonial-author">— Priya, South Norwood</div>
+          <p class="testimonial-text">[Testimonial placeholder — replace with a verified customer quote as reviews come in.]</p>
+          <div class="testimonial-author">— First name, Croydon area</div>
         </div>
 
       </div>
@@ -382,18 +383,60 @@
   </footer>
 
   <script>
+    // ── Quote form (Formspree) ─────────────────────────────
+    // OWNER TODO: create a free form at https://formspree.io (pick the
+    // plan that suits you), then paste your endpoint below, e.g.
+    //   var FORMSPREE_ENDPOINT = 'https://formspree.io/f/abcdwxyz';
+    // Until it is configured, submitting shows a clear notice and sends
+    // nothing — no silent email-client fallback, no lost submissions.
+    var FORMSPREE_ENDPOINT = 'https://formspree.io/f/TODO_YOUR_FORM_ID';
+
     function handleSubmit(e) {
       e.preventDefault();
-      // In production this POSTs to the booking endpoint
-      // For now, opens mailto with form data
-      var f = e.target;
-      var body = 'Name: ' + f.name.value + '\n'
-               + 'Phone: ' + f.phone.value + '\n'
-               + 'Email: ' + f.email.value + '\n'
-               + 'Postcode: ' + f.postcode.value + '\n'
-               + 'Service: ' + f.service.value + '\n'
-               + 'Message: ' + f.message.value;
-      window.location.href = 'mailto:hello@pristinecleaningcrew.co.uk?subject=Quote request from ' + encodeURIComponent(f.name.value) + '&body=' + encodeURIComponent(body);
+      var form = e.target;
+      var status = document.getElementById('form-status');
+      if (!status) {
+        status = document.createElement('p');
+        status.id = 'form-status';
+        status.style.fontSize = '14px';
+        status.style.padding = '10px 14px';
+        status.style.borderRadius = '10px';
+        status.style.marginTop = '6px';
+        form.insertBefore(status, form.querySelector('.form-fineprint'));
+      }
+
+      var unconfigured = !FORMSPREE_ENDPOINT || FORMSPREE_ENDPOINT.indexOf('TODO_') !== -1 ||
+                         FORMSPREE_ENDPOINT.indexOf('YOUR_FORM_ID') !== -1;
+
+      if (unconfigured) {
+        status.className = 'form-status-warn';
+        status.innerHTML = '⚠️ Online quote requests are not connected yet. Please email ' +
+          '<a href="mailto:hello@pristinecleaningcrew.co.uk">hello@pristinecleaningcrew.co.uk</a> ' +
+          'or use the phone number in the footer, and we\'ll get straight back to you.';
+        return;
+      }
+
+      var submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
+      status.className = 'form-status-info';
+      status.textContent = 'Sending…';
+
+      fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      }).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        status.className = 'form-status-ok';
+        status.textContent = '✅ Thanks! Your quote request was sent. We aim to reply within one hour during working hours.';
+        form.reset();
+      }).catch(function () {
+        status.className = 'form-status-warn';
+        status.innerHTML = '⚠️ We couldn\u2019t send your request just now. Please email ' +
+          '<a href="mailto:hello@pristinecleaningcrew.co.uk">hello@pristinecleaningcrew.co.uk</a> instead.';
+      }).finally(function () {
+        if (submitBtn) submitBtn.disabled = false;
+      });
     }
 
     // Smooth scroll for nav links
